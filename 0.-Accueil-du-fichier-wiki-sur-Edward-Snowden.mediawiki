@@ -6,6 +6,8 @@ On espère que ça vous plaira, et que vous apprendrez plein de choses.
 
 <img src="https://branchez-vous.com/wp-content/uploads/2014/08/edwardsnowden.jpg"/>
 
+Voici les liens vers les différentes parties de notre Wiki :
+
 [[1. Introduction : Qui est Edward Snowden ?|1. Introduction : Qui est Edward Snowden ?]]
 
 [[2. Contexte et biographie de Snowden|2. Contexte et biographie de Snowden]]
