@@ -1,4 +1,6 @@
-En 2013, Edward Snowden décide de révéler des secrets d’état auquel il avait accès grâce à son poste a la NSA (national security agency). Il va donc télécharger un important volume de document (environ 1.7 millions) et va les envoyer à deux journalistes, Glenn Greenwald et Laura Poitras. A partir du 6 juin, les informations sont progressivement rendues publics grâce à plusieurs titres de presse.   
+En 2013, Edward Snowden décide de révéler des secrets d’état auquel il avait accès grâce à son poste a la <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">National Security Agency (NSA)</a>. Il va donc télécharger un important volume de document (environ 1.7 millions) et va les envoyer à deux journalistes, <a href="https://fr.wikipedia.org/wiki/Glenn_Greenwald">Glenn Greenwald </a>et <a href="https://fr.wikipedia.org/wiki/Laura_Poitras">Laura Poitras</a> . A partir du 6 juin, les informations sont progressivement rendues publics grâce à plusieurs titres de presse.   
+
+
 
 Dans les mois et année qui ont suivis, les révélations vont continuer, et vont contribuer à faire connaitre à tous l’ampleur des renseignements collecter par les services secrets américains et britanniques.  Les articles montrent l’existence des programmes PRISM et XKeyscore, ces programmes collecter des informations en ligne, espionne les câbles sous-marins de télécommunications intercontinentales et les institutions internationales comme le conseil européen à Bruxelles ou encore le siège des nations unies.  
 
