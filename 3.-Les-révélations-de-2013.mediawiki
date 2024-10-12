@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://i.pinimg.com/564x/4f/a8/2a/4fa82a7005f08df575318e5138303e00.jpg"/>
+</p>
+
 <p align="justify">
 En 2013, Edward Snowden décide de révéler des secrets d’état auquel il avait accès grâce à son poste a la <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">National Security Agency (NSA)</a>. Il va donc télécharger un important volume de document (environ 1.7 millions) et va les envoyer à deux journalistes, <a href="https://fr.wikipedia.org/wiki/Glenn_Greenwald">Glenn Greenwald </a>et <a href="https://fr.wikipedia.org/wiki/Laura_Poitras">Laura Poitras</a> . A partir du 6 juin, les informations sont progressivement rendues publics grâce à plusieurs titres de presse.   
 </p>
@@ -8,6 +12,7 @@ Dans les mois et année qui ont suivis, les révélations vont continuer, et von
 <p align="center">
 <img src="https://www.humanite.fr/wp-content/uploads/2014/03/prism1.jpg?w=700"/>
 </p>
+
 <p align="justify">
 Le programme PRISM surveiller également les activités des utilisateurs “normaux” sur internet grâce à la collaboration de grande entreprise comme Google, YouTube, Facebook, Yahoo, et d’autres. Grâce à ces entreprises, il accéder aux mails, aux photos, au fichier, ect... De nombreux utilisateurs à travers le monde. Grace a des mots clés, les entreprises savait quels fichiers il fallait envoyer ou non. Officiellement, le programme est présenté comme un système de lutte antiterrorismes.  Mais en réalité Edward Snowden a révélé que ce n’était pas le cas. Plusieurs compagnies concernées ont répondu qu'elles ne fournissaient pas d'informations en vrac à la <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">NSA</a>, mais que chaque demande de renseignement devait concerner des individus et être en accord avec le FISA (Foreign Intelligence Surveillance Act). En août 2013, le quotidien “The Guardian” a révélé que la <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">NSA</a> aurait versé en indemnisations plusieurs millions de dollars aux entreprises afin de certifier que la livraison des données concerne uniquement les individus qui résident en dehors des États-Unis.  
 </p>
