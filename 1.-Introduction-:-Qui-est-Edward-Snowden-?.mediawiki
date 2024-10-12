@@ -1,10 +1,8 @@
 
 '''Edward Snowden''' est '''un ancien employé de la <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">NSA (National Security Agency)</a> et aussi '''un sous-traitant de la <a href="https://fr.wikipedia.org/wiki/Central_Intelligence_Agency">CIA (Central Intelligence Agency)</a> , il est devenu mondialement connu en''' 2013''' car il a divulgué des informations sensibles classifiées de l’état Américain. Il a donc révélé des informations compromettantes sur '''les programmes de surveillance de masse des état unis et de leur allier''' ces informations ont permis de mettre en lumière l’étendue de la collecte de tels que la collecte de métadonnées téléphoniques et la surveillance des communications internet de citoyens ordinaires et de dirigeants étrangers.  
 
-
-
 <p align="center">
 <img src="https://i.pinimg.com/236x/a0/2d/0e/a02d0e30fb95f878b351d5e11fddf90d.jpg"/>
 </p>
 
-'''Les dénonciations de Snowden''' ont créé un véritable débat mondial sur le droit du numérique mais aussi de '''la frontière entre la sécurité nationale et la vie privée individuelle''', il fallait donc trouver un équilibre entre la protection des citoyens tout en respectant leur liberté individuelle, le publique était mitigée certaine personne le considéré comme '''un héros''' d’autre le qualifié de '''traitre''' et l’accusé de mettre en danger la sécurité nationale américaine.  
+[[3. Les révélations de 2013|Les dénonciations de Snowden]] ont créé un véritable débat mondial sur le droit du numérique mais aussi de '''la frontière entre la sécurité nationale et la vie privée individuelle''', il fallait donc trouver un équilibre entre la protection des citoyens tout en respectant leur liberté individuelle, le publique était mitigée certaine personne le considéré comme '''un héros''' d’autre le qualifié de '''traitre''' et l’accusé de mettre en danger la sécurité nationale américaine.  
