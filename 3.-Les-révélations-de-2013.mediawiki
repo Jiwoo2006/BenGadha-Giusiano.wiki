@@ -23,3 +23,7 @@ En <a href="https://fr.wikipedia.org/wiki/France">France</a>, la <a href="https:
 <p align="justify">
 Les révélations ce sont dérouler sur plusieurs années, les plus récentes semble dater de '''2020'''.  
 </p>
+
+<p align="center">
+[[1. Introduction : Qui est Edward Snowden ?|Page Précédente]] [[3. Les révélations de 2013|Page suivante]]
+</p>
