@@ -1,1 +1,3 @@
-Welcome to the BenGadha-Giusiano wiki!
+Bienvenue sur le BenGadha-Giusiano wiki!
+
+Nous vous invitons à parcourir nos pages.
