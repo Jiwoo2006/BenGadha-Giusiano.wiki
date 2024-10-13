@@ -1,6 +1,6 @@
-Nous tenons a remercier Messieurs Mickael Martin Nevot de nous avoir fait découvrir l'histoire de Edward Snowden. 
+Nous tenons à remercier messieurs Mickael Martin Nevot de nous avoir fait découvrir l'histoire d'Edward Snowden. 
 
-Voici les liens de différents sites ou vidéo dans lesquels nous avons pris des informations : 
+Voici les liens des différents sites ou vidéos dans lesquels nous avons pris des informations : 
 
 * https://enseignants.lumni.fr/fiche-media/00000001807/revelations-d-edward-snowden-sur-le-programme-de-surveillance-de-la-nsa.html  
 * https://www.leparisien.fr/international/tout-comprendre-a-l-affaire-snowden-07-11-2017-7378926.php 
@@ -20,7 +20,6 @@ Et voici les liens qui nous ont aider a écrire et mettre en page :
 * https://en.wikipedia.org/wiki/Help:Wikitext 
 
 Si vous voulez (re)lire une page du wiki voici les liens : 
-
 
 :[[0. Accueil du fichier wiki sur Edward Snowden|0. Accueil du fichier wiki sur Edward Snowden]]
 
