@@ -4,7 +4,7 @@
 </p>
 
 <p align="justify">
-Nous pouvons dire que '''l'héritage d'Edward Snowden''' est un sujet complexe et sûrement controversé. Lorsqu’il révéla l’ampleur des programmes de surveillance de la  <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">NSA (National Security Agency)</a> en '''2013''' . Il a permis de changer la manière dont le monde percevait la confidentialité et les droits numériques, mais aussi d’exposer la collecte massive de données par les agences de renseignement américaines et leurs partenaires .
+Nous pouvons dire que '''l'héritage d'Edward Snowden''' est un sujet complexe et sûrement controversé. Lorsqu’il révéla l’ampleur des programmes de surveillance de la  <a href="https://fr.wikipedia.org/wiki/National_Security_Agency">NSA (National Security Agency)</a> en '''2013'''. Il a permis de changer la manière dont le monde percevait la confidentialité et les droits numériques, mais aussi d’exposer la collecte massive de données par les agences de renseignement américaines et leurs partenaires.
 </p>
 
 Ces révélations ont créé '''un grand débat public''' sur les limites de la surveillance gouvernementale et la nécessité de respecter ''' les droits fondamentaux '''comme la '''liberté d’expression''', mais aussi le''' droit à la vie privée'''. Sur le plan international, ses révélations ont également déclenché une''' prise de conscience collective''', poussant de nombreux pays à renforcer leurs politiques de '''sécurité numériques '''et de '''chiffrement des données''' pour protéger les utilisateurs contre des abus potentiels.
