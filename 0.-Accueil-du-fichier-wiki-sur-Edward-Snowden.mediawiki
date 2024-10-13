@@ -6,7 +6,7 @@ On espère que ça vous plaira, et que vous apprendrez plein de choses.
 
 <img src="https://branchez-vous.com/wp-content/uploads/2014/08/edwardsnowden.jpg"/>
 
-Voici les liens vers les différentes parties de notre Wiki :
+Voici les liens vers les différentes parties de notre Wiki : 
 
 :[[1. Introduction : Qui est Edward Snowden ?|1. Introduction : Qui est Edward Snowden ?]]
 
@@ -19,3 +19,5 @@ Voici les liens vers les différentes parties de notre Wiki :
 :[[5. Les conséquences des révélations|5. Les conséquences des révélations]]
 
 :[[6. L’héritage de Snowden|6. L’héritage de Snowden]]
+
+:[[7. Remerciement et Sources|7. Remerciement et Sources]]
